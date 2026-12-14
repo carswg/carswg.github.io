@@ -17,4 +17,25 @@ categories:
 
 Paper link: https://arxiv.org/abs/2608.10923
 
-Zoom link will be shared via email or upon request. 
+**Recording:** 
+```{=html}
+<iframe src="https://drive.google.com/file/d/1_mpl6bj3CCxG55iN31uM8EdDDKWQEN9G/preview" width="640" height="480" allowfullscreen="true" allow="autoplay"></iframe>
+```
+
+```{=html}
+<script src="https://giscus.app/client.js"
+        data-repo="carswg/carswg.github.io"
+        data-repo-id="R_kgDOLX8xOg"
+        data-category="General"
+        data-category-id="DIC_kwDOLX8xOs4CeZQB"
+        data-mapping="title"
+        data-strict="1"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="light_high_contrast"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+</script>
+```
